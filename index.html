@@ -47,6 +47,29 @@
                 <p class="section-subtitle">Explora cada rincón con su historia, arquitectura y coordenadas geográficas.</p>
             </div>
             
+            
+            <!-- Controls: Search & Filter -->
+            <div class="controls-container">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar destino por nombre o país..." autocomplete="off">
+                    <button id="clearSearch" class="clear-btn" style="display: none;"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos (<span id="countTotal">10</span>)</button>
+                    <button class="filter-btn" data-filter="america">América</button>
+                    <button class="filter-btn" data-filter="europa">Europa</button>
+                    <button class="filter-btn" data-filter="asia">Asia</button>
+                    <button class="filter-btn" data-filter="africa">África</button>
+                </div>
+            </div>
+            
+            <div id="noResults" class="no-results" style="display: none;">
+                <i class="fa-solid fa-compass fa-2x"></i>
+                <p>No se encontraron destinos que coincidan con tu búsqueda.</p>
+            </div>
+
             <div class="destinations-grid" id="destinationsGrid">
                 
                 <!-- Destino 1: Machu Picchu -->
